@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #18202f;
+    background: #f6f2ea;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .answer-card {
+    @apply relative flex min-h-28 w-full items-stretch overflow-hidden rounded-lg border bg-white text-left shadow-sm transition;
+  }
+
+  .answer-card:hover {
+    @apply -translate-y-0.5 border-lake shadow-soft;
+  }
+}

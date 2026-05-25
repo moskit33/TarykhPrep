@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-label="History study panel">
+  <rect width="720" height="720" fill="#2d6a78"/>
+  <path d="M0 510c120-54 210-64 332-26 118 37 221 32 388-46v282H0z" fill="#d7a847"/>
+  <path d="M65 208c126-58 251-58 377 0 71 32 140 42 213 24v300c-78 19-151 9-223-24-121-55-242-55-367 0z" fill="#f6f2ea" opacity=".95"/>
+  <path d="M92 238c111-41 218-37 322 11 70 32 139 44 207 31" fill="none" stroke="#bf6f45" stroke-width="18" stroke-linecap="round"/>
+  <path d="M92 302c111-41 218-37 322 11 70 32 139 44 207 31" fill="none" stroke="#57715e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M92 366c111-41 218-37 322 11 70 32 139 44 207 31" fill="none" stroke="#18202f" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="560" cy="138" r="74" fill="#d7a847"/>
+  <path d="M536 138h48M560 114v48" stroke="#18202f" stroke-width="15" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q-001",
+    "translations": {
+      "ru": {
+        "question": "В каком году была принята первая Конституция независимой Кыргызской Республики?",
+        "explanation": "Первая Конституция независимого Кыргызстана была принята 5 мая 1993 года."
+      },
+      "ky": {
+        "question": "Көз карандысыз Кыргыз Республикасынын биринчи Конституциясы кайсы жылы кабыл алынган?",
+        "explanation": "Көз карандысыз Кыргызстандын биринчи Конституциясы 1993-жылдын 5-майында кабыл алынган."
+      },
+      "en": {
+        "question": "In which year was the first Constitution of independent Kyrgyz Republic adopted?",
+        "explanation": "The first Constitution of independent Kyrgyzstan was adopted on May 5, 1993."
+      }
+    },
+    "options": [
+      {
+        "id": "1991",
+        "image": "/images/options/constitution-1991.svg",
+        "translations": {
+          "ru": "1991 год",
+          "ky": "1991-жыл",
+          "en": "1991"
+        }
+      },
+      {
+        "id": "1993",
+        "image": "/images/options/constitution-1993.svg",
+        "translations": {
+          "ru": "1993 год",
+          "ky": "1993-жыл",
+          "en": "1993"
+        }
+      },
+      {
+        "id": "1995",
+        "image": "/images/options/constitution-1995.svg",
+        "translations": {
+          "ru": "1995 год",
+          "ky": "1995-жыл",
+          "en": "1995"
+        }
+      },
+      {
+        "id": "1998",
+        "image": "/images/options/constitution-1998.svg",
+        "translations": {
+          "ru": "1998 год",
+          "ky": "1998-жыл",
+          "en": "1998"
+        }
+      }
+    ],
+    "correctOptionId": "1993"
+  },
+  {
+    "id": "q-002",
+    "translations": {
+      "ru": {
+        "question": "Какой древний город на Великом шелковом пути находился на территории современного Кыргызстана?",
+        "explanation": "Баласагун был важным городом Чуйской долины и связан с историей Караханидского государства."
+      },
+      "ky": {
+        "question": "Улуу Жибек жолундагы кайсы байыркы шаар азыркы Кыргызстандын аймагында жайгашкан?",
+        "explanation": "Баласагун Чүй өрөөнүндөгү маанилүү шаар болуп, Караханиддер мамлекетинин тарыхы менен байланыштуу."
+      },
+      "en": {
+        "question": "Which ancient Silk Road city was located in the territory of modern Kyrgyzstan?",
+        "explanation": "Balasagun was an important city in the Chuy Valley and is tied to the Karakhanid state."
+      }
+    },
+    "options": [
+      {
+        "id": "balasagun",
+        "image": "/images/options/balasagun.svg",
+        "translations": {
+          "ru": "Баласагун",
+          "ky": "Баласагун",
+          "en": "Balasagun"
+        }
+      },
+      {
+        "id": "rome",
+        "image": "/images/options/rome.svg",
+        "translations": {
+          "ru": "Рим",
+          "ky": "Рим",
+          "en": "Rome"
+        }
+      },
+      {
+        "id": "athens",
+        "image": "/images/options/athens.svg",
+        "translations": {
+          "ru": "Афины",
+          "ky": "Афины",
+          "en": "Athens"
+        }
+      },
+      {
+        "id": "memphis",
+        "image": "/images/options/memphis.svg",
+        "translations": {
+          "ru": "Мемфис",
+          "ky": "Мемфис",
+          "en": "Memphis"
+        }
+      }
+    ],
+    "correctOptionId": "balasagun"
+  },
+  {
+    "id": "q-003",
+    "translations": {
+      "ru": {
+        "question": "Как называется эпос, который занимает центральное место в кыргызской устной традиции?",
+        "explanation": "Эпос «Манас» является одним из ключевых памятников кыргызской культуры и устной истории."
+      },
+      "ky": {
+        "question": "Кыргыз оозеки салтында борбордук орунду ээлеген эпос кандай аталат?",
+        "explanation": "«Манас» эпосу кыргыз маданиятынын жана оозеки тарыхынын негизги мурастарынын бири."
+      },
+      "en": {
+        "question": "What is the epic that holds a central place in Kyrgyz oral tradition?",
+        "explanation": "The Epic of Manas is one of the central works of Kyrgyz culture and oral history."
+      }
+    },
+    "options": [
+      {
+        "id": "manas",
+        "image": "/images/options/manas.svg",
+        "translations": {
+          "ru": "Манас",
+          "ky": "Манас",
+          "en": "Manas"
+        }
+      },
+      {
+        "id": "iliad",
+        "image": "/images/options/iliad.svg",
+        "translations": {
+          "ru": "Илиада",
+          "ky": "Илиада",
+          "en": "Iliad"
+        }
+      },
+      {
+        "id": "shahnameh",
+        "image": "/images/options/shahnameh.svg",
+        "translations": {
+          "ru": "Шахнаме",
+          "ky": "Шахнаме",
+          "en": "Shahnameh"
+        }
+      },
+      {
+        "id": "beowulf",
+        "image": "/images/options/beowulf.svg",
+        "translations": {
+          "ru": "Беовульф",
+          "ky": "Беовульф",
+          "en": "Beowulf"
+        }
+      }
+    ],
+    "correctOptionId": "manas"
+  },
+  {
+    "id": "q-004",
+    "translations": {
+      "ru": {
+        "question": "Какое государство существовало в Центральной Азии в X-XII веках и связано с городом Баласагун?",
+        "explanation": "Баласагун был одним из важных центров Караханидского государства."
+      },
+      "ky": {
+        "question": "X-XII кылымдарда Борбор Азияда жашап, Баласагун шаары менен байланышкан мамлекет кайсы?",
+        "explanation": "Баласагун Караханиддер мамлекетинин маанилүү борборлорунун бири болгон."
+      },
+      "en": {
+        "question": "Which state existed in Central Asia in the 10th-12th centuries and was connected with Balasagun?",
+        "explanation": "Balasagun was one of the important centers of the Karakhanid state."
+      }
+    },
+    "options": [
+      {
+        "id": "karakhanids",
+        "image": "/images/options/karakhanids.svg",
+        "translations": {
+          "ru": "Караханидское государство",
+          "ky": "Караханиддер мамлекети",
+          "en": "Karakhanid state"
+        }
+      },
+      {
+        "id": "roman-empire",
+        "image": "/images/options/roman-empire.svg",
+        "translations": {
+          "ru": "Римская империя",
+          "ky": "Рим империясы",
+          "en": "Roman Empire"
+        }
+      },
+      {
+        "id": "byzantium",
+        "image": "/images/options/byzantium.svg",
+        "translations": {
+          "ru": "Византия",
+          "ky": "Византия",
+          "en": "Byzantium"
+        }
+      },
+      {
+        "id": "han-dynasty",
+        "image": "/images/options/han-dynasty.svg",
+        "translations": {
+          "ru": "Династия Хань",
+          "ky": "Хань династиясы",
+          "en": "Han dynasty"
+        }
+      }
+    ],
+    "correctOptionId": "karakhanids"
+  },
+  {
+    "id": "q-005",
+    "translations": {
+      "ru": {
+        "question": "Когда Кыргызстан провозгласил государственную независимость?",
+        "explanation": "День независимости Кыргызской Республики отмечается 31 августа, после принятия декларации в 1991 году."
+      },
+      "ky": {
+        "question": "Кыргызстан мамлекеттик көз карандысыздыгын качан жарыялаган?",
+        "explanation": "Кыргыз Республикасынын Эгемендүүлүк күнү 1991-жылы кабыл алынган декларациядан кийин 31-августта белгиленет."
+      },
+      "en": {
+        "question": "When did Kyrgyzstan declare state independence?",
+        "explanation": "The Kyrgyz Republic marks Independence Day on August 31, following the 1991 declaration."
+      }
+    },
+    "options": [
+      {
+        "id": "1991-08-31",
+        "image": "/images/options/independence-day.svg",
+        "translations": {
+          "ru": "31 августа 1991 года",
+          "ky": "1991-жылдын 31-августу",
+          "en": "August 31, 1991"
+        }
+      },
+      {
+        "id": "1990-10-27",
+        "image": "/images/options/october-1990.svg",
+        "translations": {
+          "ru": "27 октября 1990 года",
+          "ky": "1990-жылдын 27-октябры",
+          "en": "October 27, 1990"
+        }
+      },
+      {
+        "id": "1993-05-05",
+        "image": "/images/options/may-1993.svg",
+        "translations": {
+          "ru": "5 мая 1993 года",
+          "ky": "1993-жылдын 5-майы",
+          "en": "May 5, 1993"
+        }
+      },
+      {
+        "id": "1995-08-31",
+        "image": "/images/options/august-1995.svg",
+        "translations": {
+          "ru": "31 августа 1995 года",
+          "ky": "1995-жылдын 31-августу",
+          "en": "August 31, 1995"
+        }
+      }
+    ],
+    "correctOptionId": "1991-08-31"
+  }
+]
